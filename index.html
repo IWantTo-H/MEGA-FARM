@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="btns/btn1.css">
+    <link rel="icon" href="icons/MedIcon.ico" type="image/x-icon">
+    <title>Медицинские изделия купить оптом</title>
+</head>
+<body>
+  <div>
+    <div class="wave"></div>
+    <div class="wave"></div>
+    <div class="wave"></div>
+ </div>
+    <div class="top">
+        <div class="logo">
+            <img src="img/logo.png" alt="">
+        </div>
+        <div class="header">
+            <div class="menu">
+                <div class="home">
+                    <a href="" >Главная</a>
+                </div>
+                <div class="about">
+                    <a href="#about_the_company" >О компании</a>
+                </div>
+                <div class="catalog">
+                    <a href="#catalog">Каталог</a>
+                </div>
+                <div class="contacts">
+                    <a href="#contacts">Контакты</a>
+                </div>
+            </div>
+        </div>
+        <h3 style="font-size: 20px;"> <img src="icons/vibrating_phone.png" alt="" style="width: 23px; height: 24px; padding-right: 5px; "> +7 (962) 086-44-23</h3>
+
+        <div class="buttons_register">
+          <button onclick="scrollToSection('section-id')" id="requestPrice">Запросить цену</button>
+          <button onclick="showLoginForm()">Вход</button>
+        </div>
+        
+
+        <div class="login-overlay" id="login-overlay">
+          <div id="loginForm">
+            <button class="close-button" onclick="hideLoginForm()">&times;</button>
+            <h2>Добро пожаловать</h2>
+            <form id="login-form">
+              <label for="login" >Логин:</label><br>
+              <input type="text" id="login" name="login" placeholder="Имя пользователя" required><br><br>
+              <label for="password">Пароль:</label><br>
+              <input type="password" id="password" name="password" placeholder="Пароль" required><br><br>
+              <button style="width: 50%;" type="button" onclick="checkCredentials()">Войти</button>
+            </form>
+          </div>
+        </div>
+    </div>   
+    
+    <div class="block1">
+        <div class="back">
+            <img src="img/a.jpg" alt="" class="dc">
+        </div>
+        <div class="introduction">
+            <h1 class="line1">Покупай медицинские изделия</h1>
+            <h1 class="line2"> <span style="color: rgb(255, 255, 255);">Быстро и оптом!</span></h1>      
+        </div>
+    </div>
+
+    <div style="height: 50px;" id="catalog"></div>
+
+    <div class="titr">
+        <h1>Большой выбор медицинских изделий</h1>
+    </div>
+
+    <div>
+      <p>Наша компания предлагает широкий ассортимент качественных медицинских изделий по доступным ценам. Мы работаем с проверенными поставщиками и гарантируем надежность и безопасность нашей продукции. Быстрая доставка.</p>
+  </div>
+
+    <div class="container">
+        <div class="row">
+          <div class="card">
+            <img src="img_cards/image1.png" alt="" class="card-img">
+            <img src="img_cards/image1_hover.png" alt="" class="card-img hover-img">         
+          </div>
+          <div class="masks">
+            <h3>Маски одноразовые</h3>
+            <p>Маска медицинская 3-сл. СМС с нос. фиксатором в п/э голубая, с усиленной фильтрации</p>
+          </div>
+          <div class="card">
+            <img src="img_cards/image2.jpg" alt="Товар 2" class="card-img">
+            <img src="img_cards/image2_hover.jpg" alt="Товар 2 (hover)" class="card-img hover-img">     
+          </div>
+          <div class="masks">
+            <h3>Перчатки латексные</h3>
+            <p>Латексные перчатки текстурированные неопудренные голубые, нестерильные, размер S, M, L</p>
+          </div>
+          <div class="card">
+            <img src="img_cards/image3.jpg" alt="Товар 3" class="card-img">
+            <img src="img_cards/image3_hover.jpg" alt="Товар 3 (hover)" class="card-img hover-img">
+          </div>
+          <div class="masks">
+            <h3>Шприцы медицинские</h3>
+            <p>Шприц 3 мл с иглой 0,63х32 мм (23Gх1 1/4")</p>
+          </div>
+        </div>
+        <div class="row">
+          <div class="card">
+            <img src="img_cards/image4.jpg" alt="Товар 4" class="card-img">
+            <img src="img_cards/image4_hover.jpg" alt="Товар 4 (hover)" class="card-img hover-img">
+          </div>
+          <div class="masks">
+            <h3>Марля медицинская</h3>
+            <p>Марля медицинская отбеленная пл. 28 г/м2</p>
+          </div>
+          <div class="card">
+            <img src="img_cards/image5.jpg" alt="Товар 5" class="card-img">
+            <img src="img_cards/image5_hover.jpg" alt="Товар 5 (hover)" class="card-img hover-img">          
+          </div>
+          <div class="masks">
+            <h3>Перчатки нитриловые</h3>
+            <p>Нитриловые перчатки нестерильные, неопудренные, анатомическая форма  Цвет: голубой</p>
+          </div>
+          <div class="card">
+            <img src="img_cards/image6.jpg" alt="Товар 6" class="card-img">
+            <img src="img_cards/image6_hover.png" alt="Товар 6 (hover)" class="card-img hover-img">
+          </div>   
+          <div class="masks">
+            <h3>Бинт эластичный</h3>
+            <p>
+              Бинт эластичный медицинский 
+              5мх8см, высокой растяжимости</p>
+          </div>       
+        </div>
+        
+        <div class="row">
+          <div class="card">
+            <img src="img_cards/image7.jpg" alt="Товар 7" class="card-img">
+            <img src="img_cards/image7_hover.png.jpg" alt="Товар 7 (hover)" class="card-img hover-img">
+          </div>
+          <div class="masks">
+            <h3>Перчатки хирургические</h3>
+            <p>Перчатки хирургические латексные с индикацией прокола 7.0, стерильные</p>
+          </div>
+          <div class="card">
+            <img src="img_cards/image8.png" alt="Товар 8" class="card-img">
+            <img src="img_cards/image8_hover.jpeg" alt="Товар 8 (hover)" class="card-img hover-img">
+          </div>
+          <div class="masks">
+            <h3>Перчатки виниловые</h3>
+            <p>Виниловые перчатки, одноразовые, неопудренные - Цвет: Прозрачный</p>
+          </div>
+          <div class="card">
+            <img src="img_cards/image9.png" alt="Товар 9" class="card-img">
+            <img src="img_cards/image9_hover.jpeg" alt="Товар 9 (hover)" class="card-img hover-img">
+          </div>
+          <div class="masks">
+            <h3>Бинт марлевый</h3>
+            <p>Бинт марлевый медицинский стерильный нестерильный 5*10</p>
+          </div>
+        </div>
+      </div> 
+
+<div style="height: 100px;" id="about_the_company"></div>
+<div class="block2" >  
+  <div class="titr2">
+    <div class="header">
+        <h1>О компании</h1>       
+    </div>    
+    <div class="separator"></div>
+    <h2>ООО «Мега-Фарм»</h2>
+    <div class="block2titr2">
+      <p class="titr2p">Наша компания является надежным и опытным поставщиком медицинских изделий для оптовых покупателей. Мы специализируемся на предоставлении широкого ассортимента высококачественной продукции, отвечающей самым строгим стандартам качества и безопасности. С момента основания в 2014 мы постоянно расширяем ассортимент и совершенствуем свои услуги, чтобы наилучшим образом соответствовать потребностям наших клиентов.</p>
+      <p class="titr2p">Мы предлагаем широкий выбор медицинских товаров, включая перевязочные материалы, медицинское оборудование, расходные материалы для лабораторий, и многое другое. Сотрудничаем только с проверенными производителями, гарантируя высокое качество и соответствие продукции всем необходимым сертификатам. Наши специалисты всегда готовы оказать профессиональную консультацию и помочь с выбором необходимой продукции.</p>
+      <p class="titr2p">Мы гордимся нашими долгосрочными отношениями с клиентами и стремимся к взаимовыгодному сотрудничеству. Свяжитесь с нами, чтобы узнать больше о наших продуктах и услугах, а также обсудить возможности долгосрочного партнерства.</p>
+    </div> 
+</div>
+</div>
+<div class="block3">
+  <section id="section-id">
+  <img src="img/backform.jpg" alt="">
+</section>
+
+<div class="form-container" id="price-request-form">
+  <form>
+    <label for="fio">ФИО:</label><br>
+    <input type="text" id="fio" name="fio" required><br><br>
+
+    <label for="phone">Номер телефона:</label><br>
+    <input type="tel" id="phone" name="phone" required><br><br>
+
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" required><br><br>
+    
+    <button id="btn3" type="submit">Отправить</button>
+  </form>
+</div>
+
+<div id="success-message" class="hidden"> 
+  <img src="icons/notification.gif" alt=""> 
+  <span>Отправлено!</span>
+</div>
+
+<div class="basement" id="contacts">
+  <div>
+    <img src="img/logo.png" alt="Логотип">
+    <h3>Мы всегда с вами</h3>
+  </div>
+
+  <div>
+    <h2>Контакты</h2>
+    <p class="contact-item"><span class="icon phone"></span> +7 (962) 086-44-23</p>
+    <p class="contact-item"><span class="icon email"></span> agahanov77@gmail.com</p>
+    <p>ООО «Мега-фарм» зарегистрировано по адресу: 355035, край Ставропольский, г. Ставрополь, улица 3 Промышленная 7/А</p>
+  </div>
+
+  <div>
+    <h2>Наши партнеры</h2>
+    <p>Эском</p>
+    <p>Benovy</p>
+    <p>ООО «ГОФРОТАРА»</p>
+  </div>
+
+  <div class="separator"></div>
+
+  <div class="app-logos">
+    <img src="icons/tg.gif" alt="Логотип приложения 1">
+    <img src="icons/whatsap.gif" alt="Логотип приложения 2">
+    <img src="icons/vk.gif" alt="Логотип приложения 3">
+    <img src="icons/viber.gif" alt="Логотип приложения 4">
+  </div>
+</div>
+  <p class="contact-us">Свяжитесь с нами</p>
+</div>
+  <p class="copyright">&copy; 2023 Мега-Фарм. Все права защищены.</p>
+
+
+<script src="script.js"></script>
+<script src="loginForm.js"></script>
+<script src="message.js"></script>
+<script src="btnScroll.js"></script> 
+<script src="btns/btn3.js"></script>
+</body>
+</html>

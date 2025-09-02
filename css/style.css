@@ -1,0 +1,702 @@
+@font-face {
+    font-family: 'Asterisk';
+    src: url('/fonts/Asterisk.ttf');
+}
+
+body {
+    margin: 0;
+    font-family: 'Asterisk'; 
+}
+
+.top {
+    height: 90px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background-color: #ffffff;
+    box-sizing: border-box;
+    border-bottom: 5px solid rgb(132, 0, 255);
+    font-size: 20px;
+    position: sticky;
+    top: 0; 
+    z-index: 1000; 
+}
+
+.header{
+    color: rgb(53, 0, 159);
+}
+
+.logo img {
+    height: 80px;
+    padding-left: 80px;
+}
+
+.header .menu {
+    display: flex;
+}
+
+.header .menu > div {
+    margin-right: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+.header .menu > div:hover {
+    background-color: rgb(146, 104, 180);
+    color: white;
+}
+
+.header .menu > div:hover a {
+    color: white;
+}
+
+.header .menu a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+
+
+.buttons_register button:hover {
+    background-color: rgb(95, 19, 176);
+}
+
+.buttons_register button:active {
+    background-color: rgb(18, 13, 47);
+}
+
+/*форма с логином*/
+.login-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.login-overlay.show {
+  display: flex;
+}
+
+#loginForm {
+  background: url(https://media4.giphy.com/media/gKncmZtoUiAcQxPvap/giphy.gif) center center no-repeat;
+  background-size: cover;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  position: relative;
+  width: 480px; 
+  min-height: 680px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+#loginForm h2 {
+  color: #320354;
+  text-align: center;
+  font-weight: normal;
+  font-size: 32px;
+  margin-bottom: 40px;
+  margin-top: 0;
+}
+
+#loginForm label {
+  display: block;
+  margin-bottom: 21px;
+  color: #510074;
+  font-size: 24px;
+  margin-left: 40%;
+}
+
+#loginForm input {
+    width: 90%;
+    height: 45px;
+    margin-bottom: 15px;
+    background: rgba(255, 255, 255, 0.7);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 0 15px;
+    color: #510074;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+#loginForm input:focus {
+    border: 1px solid rgba(255,255,255,.1);
+    outline: none;
+    background: rgba(255, 255, 255, 0.495);
+}
+
+#loginForm button {
+    background: rgba(255, 255, 255, 0.632);
+    color: #510074;
+    border: none;
+    padding: 12px;
+    margin-left: 25%;
+    cursor: pointer;
+    border-radius: 8px;
+    font-size: 16px;
+    margin-top: 60px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+#loginForm button:hover {
+  background: rgba(145, 0, 145, 0.344);
+}
+
+#loginForm ::placeholder {
+  color: #510074;
+  opacity: 0.7;
+}
+
+.close-button {
+  position: absolute;
+  top: 0px;
+  right: 25px;
+  cursor: pointer;
+  background-color: transparent;
+  border: none;
+  font-size: 1.5em;
+  color: #510074;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.close-button:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+
+.buttons_register {
+  margin-top: 15px;
+  margin-bottom: 10px;
+}
+
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .top {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .logo {
+        margin-bottom: 10px;
+    }
+
+    .header .menu {
+        flex-direction: column;
+        text-align: center;
+    }
+    .header .menu > div {
+        margin: 5px 0;
+        margin-right: 0;
+    }
+
+    .buttons_register {
+        margin-top: 10px;
+    }
+}
+
+/* block1 */
+
+.back {
+    display: flex; 
+    position: relative;
+    overflow: hidden; 
+
+}
+
+.block1 {
+    position: relative; 
+    width: 100%;
+    height: 655px;
+    overflow: hidden; 
+}
+
+.back img {
+    width: 100%;
+    height: 100%; 
+    object-fit: cover;
+    opacity: 1;
+}
+
+.introduction {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center; 
+    width: 100%; 
+}
+
+.introduction h1 {
+    color: rgb(255, 255, 255);
+    font-size: 70px;
+    margin: 0;
+    line-height: 1.2;
+}
+
+
+.line1 {
+    animation: slide-in-top 1s forwards; 
+}
+
+.line2 {
+    animation: slide-in-bottom 1s forwards; 
+}
+@keyframes slide-in-top {
+    0% {
+        opacity: 0;
+        transform: translateY(-50px); 
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slide-in-bottom {
+    0% {
+        opacity: 0;
+        transform: translateY(50px); 
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/*titrs*/ 
+
+.titr {
+    text-align: center; 
+    margin-top: 5%;
+    position: relative; 
+}
+
+.titr h1 {
+    font-size: 36px;
+    color: #414141; 
+    margin-bottom: 20px; 
+}
+
+.titr::after { 
+    content: "";
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -30px;
+    width: 70%;
+    height: 3px;
+    background-color: #9000ff;
+
+}
+
+.titr + div { 
+    text-align: center;
+    margin-top: 30px;
+}
+
+.titr + div p {
+    font-size: 20px;
+    line-height: 1.5;
+    color: #666;
+    max-width: 800px;
+    margin: 0 auto;
+    padding-top: 30px;
+    padding-bottom: 50px;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+    
+/* Отзывчивость */
+@media (max-width: 768px) {
+    .card {
+      width: calc(50% - 20px);
+    }
+}
+  
+@media (max-width: 480px) {
+    .card {
+      width: calc(100% - 20px);
+    }
+}
+
+.masks{
+    width: 200px;
+    height: 200px;
+    font-size: large;
+    padding-top: 20px;
+    color: rgb(63, 6, 123);
+}
+
+.masks h3{
+    padding-left: 50%;
+    width: 300px;
+    margin-top: 0;
+}
+
+.masks p{
+    width: 300px;
+    line-height: 200%;
+    padding-left: 25%;
+    text-align: justify;
+}
+
+.card {
+    background-color: white;
+    width: 400px;
+    height: 300px;
+    margin: 10px;
+    box-shadow: 2px 2px 5px rgba(68, 81, 255, 0.414);
+    position: relative;
+    overflow: hidden;
+}
+  
+.card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: opacity 0.3s ease;
+}
+  
+.card img.hover-img {
+    opacity: 0;
+    height: 100%;
+    width: 100%;
+}
+  
+.card:hover .card-img {
+    opacity: 0;
+}
+  
+.card:hover .hover-img { 
+    opacity: 1; 
+}
+
+/*block2*/
+
+.block2{
+    height: 800px;
+    width: 100%;
+    background-color: #f8f8f8;
+}
+.header {
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 36px;
+    color: #414141;
+    margin-bottom: 10px; 
+    padding-top: 3%;
+}
+
+.header h2 {
+    font-size: 30px;
+    color: #414141;
+    margin: 0;
+}
+
+.separator {
+    width: 70%;
+    margin: 20px auto 0;
+    height: 3px;
+    background-color: #9000ff;
+}
+
+.titr2 h2{
+    text-align: center;
+    color: #414141;
+    font-size: 30px;
+}
+.block2titr2{
+    padding: 20%;
+    padding-top: 1%;
+}
+
+.block2titr2 p{
+    text-align: justify; 
+    font-size: 20px;
+    line-height: 1.6;
+    color: #444; 
+    margin-bottom: 20px;
+}
+
+/*block3*/
+
+.block3 {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+#success-message {
+  position: fixed;
+  bottom: 30%;
+  right: 20px;
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  opacity: 0;
+  transform: translateX(100%);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  width: 200px; 
+  height: 50px;
+}
+
+#success-message img {
+    max-width: 48px;
+    max-height: 48px;
+    width: auto;
+    height: auto;
+}
+
+#success-message.show {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+#success-message.hidden {
+  opacity: 0;
+  transform: translateX(100%);
+}
+
+.block3 img {
+    width: 100%;
+    height: 850px;
+    display: block;
+}
+
+.form-container {
+    position: absolute;
+    top: 150px; 
+    left: 500px;
+    background-color: rgba(248, 194, 248, 0.632);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 80px rgba(153, 0, 255, 0.451);
+    width: 400px; 
+    min-height: 350px; 
+    z-index: 1;
+}
+
+.form-container h2 {
+    margin-bottom: 30px; 
+    color: #333;
+}
+
+.form-container label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-container input[type="text"],
+.form-container input[type="tel"],
+.form-container input[type="email"] {
+    width: calc(100% - 20px); 
+    padding: 15px 10px; 
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    margin-bottom: 15px; 
+}
+
+
+
+.form-container button[type="submit"]:hover {
+background-color: #6000a0;
+}
+
+/*Подвал*/
+
+.basement {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 40px 0;
+    background-color: #ffffffb4;
+    color: #333;
+    padding-bottom: 0;
+}
+
+.basement > div {
+  width: 25%;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.basement img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto 20px;
+}
+
+.basement h2 {
+  margin-bottom: 10px; 
+  color: #550691;
+}
+
+.basement p {
+    margin-bottom: 5px;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #2b0646;
+}
+
+.basement .separator {
+  width: 100%;
+  height: 2px;
+  background-color: #5f0a81;
+  margin: 30px 0;
+}
+
+.basement .app-logos {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 10px;
+}
+
+.basement .app-logos img {
+  max-width: 50px;
+  height: auto;
+}
+
+.basement .copyright {
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+.app-logos-container {
+    text-align: center;
+}
+
+.app-logos {
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+  
+.contact-us {
+    font-weight: bold;
+    text-align: center;
+    margin-top: 0;
+}
+
+.icon {
+  display: inline-block; 
+  width: 20px;
+  height: 20px;
+  margin-right: 5px;
+  background-size: contain;
+}
+
+.icon.phone {
+  background-image: url('/icons/vibrating_phone.png'); 
+}
+
+.icon.email {
+  background-image: url('/icons/gmail.png');
+}
+
+body {
+  margin: auto;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  overflow: auto;
+  background: linear-gradient(315deg, rgba(255,200,250,1) 3%, rgba(173,216,230,1) 38%, rgba(200,250,240,1) 68%, rgba(255,200,200,1) 98%);
+  animation: gradient 15s ease infinite;
+  background-size: 400% 400%;
+  background-attachment: fixed;
+}
+
+@keyframes gradient {
+  0% {
+      background-position: 0% 0%;
+  }
+  50% {
+      background-position: 100% 100%;
+  }
+  100% {
+      background-position: 0% 0%;
+  }
+}
+
+.wave {
+  background: rgb(255 255 255 / 45%);
+  border-radius: 1000% 1000% 0 0;
+  position: fixed;
+  width: 200%;
+  height: 12em;
+  animation: wave 10s -3s linear infinite;
+  transform: translate3d(0, 0, 0);
+  opacity: 0.7;
+  bottom: 0;
+  left: 0;
+  z-index: -1;
+}
+
+.wave:nth-of-type(2) {
+  bottom: -1.25em;
+  animation: wave 18s linear reverse infinite;
+  opacity: 0.6;
+}
+
+.wave:nth-of-type(3) {
+  bottom: -2.5em;
+  animation: wave 20s -1s reverse infinite;
+  opacity: 0.5;
+}
+
+@keyframes wave {
+  2% {
+      transform: translateX(1);
+  }
+
+  25% {
+      transform: translateX(-25%);
+  }
+
+  50% {
+      transform: translateX(-50%);
+  }
+
+  75% {
+      transform: translateX(-25%);
+  }
+
+  100% {
+      transform: translateX(1);
+  }
+}

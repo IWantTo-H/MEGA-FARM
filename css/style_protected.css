@@ -1,0 +1,152 @@
+.container {
+    max-width: 1200px; 
+    margin: 0 auto;
+    padding: 20px; 
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+}
+
+th, td {
+    border: 1px solid #4d1053;
+    padding: 12px;
+    text-align: left;
+    background-color: #ffae0022;
+}
+
+th {
+    background-color: #e8e0fe;
+    font-weight: bold;
+    color: #4d1053;
+}
+
+button {
+    border-radius: 10px;
+    background-color: #d4195474;
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 14px;
+    color: #4d1053;
+}
+
+button:hover {
+    background-color: #d41954;
+    color: white;
+}
+
+.btn1 {
+    background-color: #5ae3776a;
+}
+
+.btn1:hover {
+    background-color: #5ae377;
+    color: white;
+}
+
+.status-pending {
+    color: orange;
+    font-weight: bold;
+}
+
+.status-Отправлено {
+    color: green; 
+    font-weight: bold;
+}
+
+.status-Запрос отклонен {
+    color: red; 
+    font-weight: bold;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 10% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 50%;
+    max-width: 600px;
+    border-radius: 10px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+}
+
+#productForm {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#productForm label {
+    font-weight: bold;
+    color: #4d1053;
+}
+
+#productForm input,
+#productForm textarea {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+#productForm button {
+    align-self: flex-end;
+    margin-top: 10px;
+}
+
+h2 {
+    text-align: center;
+    color: #4d1053;
+    margin-bottom: 20px;
+}
+
+.home-link {
+    position: fixed;
+    top: 10px; 
+    left: 10px; 
+    z-index: 1000; 
+}
+
+.home-gif {
+    width: 50px;
+    height: auto;
+    border: none;
+    cursor: pointer;
+    transition: opacity 0.3s ease;
+}
+
+.home-gif:hover {
+    opacity: 0.8;
+}
